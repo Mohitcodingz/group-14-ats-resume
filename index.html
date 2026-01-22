@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATS Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>ATS Resume Builder</h1>
+
+<div class="container">
+
+  <!--  -->
+    <div class="form">
+        <input type="text" id="name" placeholder="Full Namee" oninput="updateResume()">
+        <input type="text" id="email" placeholder="Email" oninput="updateResume()">
+        <input type="text" id="phone" placeholder="Phone" oninput="updateResume()">
+
+        <textarea id="summary" placeholder="Professional Summary" oninput="updateResume()"></textarea>
+
+        <textarea id="skills" placeholder="Skills (commaaas separated)" oninput="updateResume()"></textarea>
+
+        <textarea id="experience" placeholder="Experience" oninput="updateResume()"></textarea>
+
+        <button onclick="printResume()">Download Resume FrOm Here</button>
+    </div>
+
+    <!-- RESUME PREVIEW -->
+    <div class="resume" id="resume">
+        <h2 id="r-name">Your Name</h2>
+        <p id="r-contact">Email | Phone</p>
+
+        <h3>Summary</h3>
+        <p id="r-summary"></p>
+
+        <h3>Skills</h3>
+        <p id="r-skills"></p>
+
+        <h3>Experience</h3>
+        <p id="r-experience"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
